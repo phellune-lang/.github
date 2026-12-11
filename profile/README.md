@@ -1,12 +1,10 @@
-## Hi there 👋
+#Phellune
 
-<!--
+Phellune is a programming language built around four ideas:
 
-**Here are some ideas to get you started:**
+The heart of an efficient program is an efficient data structure.
+Safety is the responsibility of the language, not the programmer.
+Running work in parallel shouldn't mean managing threads by hand.
+High-level tools should never get in the way of low-level control. 
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Or I should say being built... Why are you here?
